@@ -1,4 +1,5 @@
-# Yubi Engineering Challenge — Problem Statement 3: Adversarial Market-Making Agent
+# Yubi Engineering Challenge 
+# Problem Statement 3: Adversarial Market-Making Agent
 
 ## Overview
 A deterministic, low-latency automated market-making engine implemented in **Java 21**. The agent quotes continuous two-sided liquidity around an Avellaneda-Stoikov reservation price while defending against adverse selection (toxic order flow), informed snipers, and quote-stuffing spoofers.
@@ -13,19 +14,15 @@ A deterministic, low-latency automated market-making engine implemented in **Jav
 Runs end-to-end compilation, automated invariant tests, and multi-seed adversarial benchmarks in under 15 seconds:
 
 ```bash
-# Local execution (requires JDK 21+ and Maven 3.9+)
 make test && make run
-
-# Or containerized execution (zero host dependencies required)
 make docker-run
-#### 3. Write `SUBMISSION.md` (Conforming to Template, Strictly Under 800 Words)
-Replace `[YOUR ROLL NUMBER]` below with your VIT Bhopal roll number before or right after running the command:
+
 
 ```bash
 cat << 'EOF' > SUBMISSION.md
 Submission Header: Problem 3 - Adversarial Market-Making Agent
 Candidate Name: Sunaina Mohapatra
-Institution & Roll Identifier: VIT Bhopal | [YOUR ROLL NUMBER]
+Institution & Roll Identifier: VIT Bhopal | 23BAI11159
 GitHub Repository Link: https://github.com/nainacore/yubi-challenge-nainacore
 Target Commit Hash: [PENDING_FINAL_SHA]
 
