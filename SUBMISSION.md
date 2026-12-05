@@ -1,6 +1,6 @@
 ### Submission Header: Problem 3 - Adversarial Market-Making Agent
 ### Candidate Name: Sunaina Mohapatra
-### Institution & Roll Identifier: VIT Bhopal | 23BAI11159
+### Institution & Roll Identifier: VIT Bhopal University | 23BAI11159
 ### GitHub Repository Link: https://github.com/nainacore/yubi-challenge-nainacore
 ### Target Commit Hash: Frozen on main branch at submission cutoff
 
