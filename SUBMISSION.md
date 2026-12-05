@@ -1,8 +1,8 @@
-Submission Header: Problem 3 - Adversarial Market-Making Agent
-Candidate Name: Sunaina Mohapatra
-Institution & Roll Identifier: VIT Bhopal | 23BAI11159
-GitHub Repository Link: https://github.com/nainacore/yubi-challenge-nainacore
-Target Commit Hash: Frozen on main branch at submission cutoff
+# Submission Header: Problem 3 - Adversarial Market-Making Agent
+# Candidate Name: Sunaina Mohapatra
+# Institution & Roll Identifier: VIT Bhopal | 23BAI11159
+# GitHub Repository Link: https://github.com/nainacore/yubi-challenge-nainacore
+# Target Commit Hash: Frozen on main branch at submission cutoff
 
 ## 1. Problem Definition
 Market makers profit by capturing the bid-ask spread across continuous two-sided quotes, but lose money to adverse selection when informed traders sweep stale quotes right before a price jump. The goal is to build a fast, deterministic quoting agent in Java 21 that adapts spreads and skews prices under toxic order flow while enforcing strict inventory, drawdown, and market-integrity invariants.
